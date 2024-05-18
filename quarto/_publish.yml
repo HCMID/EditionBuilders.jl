@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: 8a2531ad-d06f-4bff-8a22-e2c68bed0934
+      url: 'https://neelsmith.quarto.pub/editionbuilders'
