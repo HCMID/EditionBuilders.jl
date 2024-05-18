@@ -1,0 +1,47 @@
+---
+title: "API documentation"
+---
+
+
+
+
+## Functions
+
+`edited`
+
+:::{.callout-note appearance="minimal"}
+```{julia}
+#| echo: false
+#| warning: false
+using EditionBuilders
+@doc edited
+```
+:::
+
+
+## Types
+
+
+`EditionBuilder`
+
+
+:::{.callout-note appearance="minimal"}
+```{julia}
+#| echo: false
+#| warning: false
+@doc EditionBuilder
+```
+:::
+
+
+`LiteralTextBuilder`
+
+
+
+:::{.callout-note appearance="minimal"}
+```{julia}
+#| echo: false
+#| warning: false
+@doc LiteralTextBuilder
+```
+:::
