@@ -108,7 +108,13 @@ function editedelement(builder::MidBasicBuilder, el, accum)
             end
         end
     end
-    strip(join(reply," "))
+    contents = strip(join(reply," "))
+    # Surround contents of `rs` elements of type `waw` with backticks:
+    if el.name == "rs" && hasattribute(el, "type") && el["type"] == "waw"
+        "`" * contents * "`"
+    else
+        contents
+    end
 end
 
 """Walk parsed XML tree and compose text content for an edition

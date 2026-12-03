@@ -42,3 +42,10 @@ bldr = MidNormalizedBuilder("Normalized edition", "normed")
     @test normed isa CitableTextCorpus
     #@test edited = "something"
 end
+@testset "Test backticks around rs of type waw in normalized edition" begin
+    bldr = MidNormalizedBuilder("Normalized edition", "normed")
+    waw = root(parsexml("""<p>before <rs type="waw"><w>alpha</w> <w>beta</w></rs> after</p>"""))
+    @test edited_text(bldr, waw) == "before `alpha beta` after"
+    other = root(parsexml("""<p>before <rs type="ethnic"><w>alpha</w></rs> after</p>"""))
+    @test edited_text(bldr, other) == "before alpha after"
+end
